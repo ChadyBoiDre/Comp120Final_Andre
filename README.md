@@ -34,3 +34,9 @@ The project incorporates task management, Markdown documentation, branching, iss
 ## Assignment Progress
 
 This project was created for my COMP120 final assignment at Centennial College.S
+## Contact Information
+
+- Student: Andre
+- College: Centennial College
+- Course: COMP120
+- Project: Finals
